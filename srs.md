@@ -51,7 +51,7 @@ This SRS can be used by testers to test software according to specifications. Th
 This SRS can be used by the marketing department to understand what they want to advertise and what characteristics of the project will benefit clients or users.
 
 ## 1.4 Product Scope:
-In our country we know our artists are not getting their fair share of the part as different types of middlemen are engaging in their trade. Today, Bangladesh has seen a vast rise in e-commerce business and various types of goods are bought and sold online. But still now, there is no such online marketplace regarding artwork buying methods are still used everywhere which comes with a lot of hassle, uncertainty and low profitability of the artists.
+In our country we know our artists are not getting their fair share of the part as different types of middlemen are engaging in their trade. Today, Bangladesh has seen a vast rise in e-commerce business and various types of goods are bought and sold online. But still now, there is no such online marketplace regarding artwork buying methods are still used everywhere which comes with a lot of hassle, uncertainty and low profitability of the artists. By this website artist get best benefit for their artwork and customer satisfier for their artwork without any hassle.  
 
 ## 1.5 Risk Definitions:
 * Server traffic can be caused from too many users.

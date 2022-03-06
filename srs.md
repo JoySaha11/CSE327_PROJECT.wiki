@@ -44,10 +44,10 @@ On our website, our main goal is to create a connection between artists and Cust
 * Developers:
 Developers can use this SRS to quickly understand what the project is about, which aspects they should concentrate on, which aspects they should enhance, and whether there is any room for new features or functions in any upgrade.
 
-* Project Testers
+* Project Testers:
 This SRS can be used by testers to test software according to specifications. This will make testing more organized because testers will be able to quickly figure out where to look and what error or bug they should be looking for, thanks to SRS.
 
-* Marketing Department
+* Marketing Department:
 This SRS can be used by the marketing department to understand what they want to advertise and what characteristics of the project will benefit clients or users.
 
 ## 1.4 Product Scope:

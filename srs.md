@@ -10,6 +10,7 @@ Group- 04, Section-06
 Faculty: Md. Musfique Anwar
 North South University
 Date: 06/03/2022
+
 ` 
 # 1. SRS Outline:
      1. Introduction-------------------------------------------------------------------------------------------
@@ -27,10 +28,10 @@ Date: 06/03/2022
      3. Requirements-------------------------------------------------------------------------------------------
      3.1 Functional Requirements-------------------------------------------------------------------------------
      3.2 Non Functional Requirements---------------------------------------------------------------------------
+
+
+
 `
-
-
-
 # 1. Introduction:
 In this pandemic situation we all want to purchase our daily utilities by e-commerce site. The online art market now has an 8.4% share of the overall market, which is up from 7.4% in 2015. In third world country like Bangladesh people creative art doesn't have much influence. Because to show art we need art exhibition hall. Unfortunately our country doesn’t have enough exhibition hall for that to show an art in exhibition hall it is most costly. This is a web-based application for Artists and dealers who will sell and buy artwork from Artists and dealers all over the country. will provide easy access and solution for both the Artists and the buyers. This is a completely new application which will contain some features that will decrease hassle, uncertainty and low profitability of the Artists.
 
@@ -42,4 +43,12 @@ On our website, our main goal is to create a connection between artists and Cust
 * Project Testers
 * Marketing Department
 
+## 1.3 Intended Use:
+* Developers:
+Developers can use this SRS to quickly understand what the project is about, which aspects they should concentrate on, which aspects they should enhance, and whether there is any room for new features or functions in any upgrade.
 
+* Project Testers
+This SRS can be used by testers to test software according to specifications. This will make testing more organized because testers will be able to quickly figure out where to look and what error or bug they should be looking for, thanks to SRS.
+
+* Marketing Department
+This SRS can be used by the marketing department to understand what they want to advertise and what characteristics of the project will benefit clients or users.

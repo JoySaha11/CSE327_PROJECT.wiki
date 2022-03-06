@@ -5,15 +5,11 @@ Bishal Bhowmik-1831047042
 Nimme Afnan Zahan-1821227642  
 Rafin Al Zhehad-1911626642
 
-Software Engineering - CSE327
-
-Group- 04, Section-06
-
-Faculty: Md. Musfique Anwar
-
-North South University
-
-Date: 06/03/2022
+Software Engineering - CSE327  
+Group- 04, Section-06  
+Faculty: Md. Musfique Anwar  
+North South University  
+Date: 06/03/2022  
 ` 
 # 1. SRS Outline:
      1. Introduction-------------------------------------------------------------------------------------------

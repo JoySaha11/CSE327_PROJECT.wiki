@@ -5,6 +5,11 @@ Bishal Bhowmik-1831047042
 Nimme Afnan Zahan-1821227642
 Rafin Al Zhehad-1911626642
 
+Software Engineering - CSE327
+Group- 04, Section-06
+Faculty: Md. Musfique Anwar
+North South University
+Date: 06/03/2022
 ` 
 # 1. SRS Outline:
      1. Introduction-------------------------------------------------------------------------------------------
@@ -31,5 +36,10 @@ In this pandemic situation we all want to purchase our daily utilities by e-comm
 
 ## 1.1 Purpose:
 On our website, our main goal is to create a connection between artists and Customers. On this website, we create a database for them to store all information of the Artist, and customers. It’s an online platform where people can buy and Artist can sell their finest masterpieces. In this platform, we have to update the details of any products that arrive when a Artist provides any post for sale not only that we need to update our product information like price, available or not etc. We need track the order and confirm the order details when any customer buy. On this website, we need to create our details contact medium by social media where anyone can provide their opinion on how we improve our online art and craft management system.
+
+## 1.2 Intended Audience:
+* Developers
+* Project Testers
+* Marketing Department
 
 

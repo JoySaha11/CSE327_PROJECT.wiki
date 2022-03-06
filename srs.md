@@ -1,11 +1,8 @@
 # Online Arts & Crafts Management System.
 ### Prepared By:
-Joy Chandra Saha-1831563642
-
-Bishal Bhowmik-1831047042
-
-Nimme Afnan Zahan-1821227642
-
+Joy Chandra Saha-1831563642  
+Bishal Bhowmik-1831047042  
+Nimme Afnan Zahan-1821227642  
 Rafin Al Zhehad-1911626642
 
 Software Engineering - CSE327

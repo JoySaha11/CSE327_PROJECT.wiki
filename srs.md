@@ -11,3 +11,4 @@ Date: 06/03/2022
 
 # 1. SRS Outline:
 # 1. Introduction:
+In this pandemic situation we all want to purchase our daily utilities by e-commerce site. The online art market now has an 8.4% share of the overall market, which is up from 7.4% in 2015. In third world country like Bangladesh people creative art doesn't have much influence. Because to show art we need art exhibition hall. Unfortunately our country doesn’t have enough exhibition hall for that to show an art in exhibition hall it is most costly. This is a web-based application for Artists and dealers who will sell and buy artwork from Artists and dealers all over the country. will provide easy access and solution for both the Artists and the buyers. This is a completely new application which will contain some features that will decrease hassle, uncertainty and low profitability of the Artists.

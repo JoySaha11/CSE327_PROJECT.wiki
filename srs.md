@@ -17,7 +17,6 @@ Faculty: Md. Musfique Anwar
 North South University
 
 Date: 06/03/2022
-
 ` 
 # 1. SRS Outline:
      1. Introduction-------------------------------------------------------------------------------------------
@@ -35,8 +34,6 @@ Date: 06/03/2022
      3. Requirements-------------------------------------------------------------------------------------------
      3.1 Functional Requirements-------------------------------------------------------------------------------
      3.2 Non Functional Requirements---------------------------------------------------------------------------
-
-
 
 `
 # 1. Introduction:
@@ -59,3 +56,14 @@ This SRS can be used by testers to test software according to specifications. Th
 
 * Marketing Department
 This SRS can be used by the marketing department to understand what they want to advertise and what characteristics of the project will benefit clients or users.
+
+## 1.4 Product Scope:
+In our country we know our artists are not getting their fair share of the part as different types of middlemen are engaging in their trade. Today, Bangladesh has seen a vast rise in e-commerce business and various types of goods are bought and sold online. But still now, there is no such online marketplace regarding artwork buying methods are still used everywhere which comes with a lot of hassle, uncertainty and low profitability of the artists.
+
+## 1.5 Risk Definitions:
+* Server traffic can be caused from too many users.
+* Fraud users can’t be detected.
+* A large number of customers using the server at the same time can cause it to crash.
+* On-time delivery supplier fails to deliver sometimes.
+* System security and customers info security
+

@@ -60,6 +60,8 @@ In our country we know our artists are not getting their fair share of the part 
 * On-time delivery supplier fails to deliver sometimes.
 * System security and customers info security
 
+## 2 Overall Description:
+
 ## 2.1 User Classes and Characteristics
 By User Login, anyone can enter into the website for getting any kind of art and craft. Users can view the list and make a purchase with the admin as well as he/she can get telecommunication service through it. Also, users can order art through this website. It will be very helpful who have an interest in art or painting. The user can be anyone. 
 

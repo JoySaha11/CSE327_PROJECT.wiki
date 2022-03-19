@@ -60,3 +60,38 @@ In our country we know our artists are not getting their fair share of the part 
 * On-time delivery supplier fails to deliver sometimes.
 * System security and customers info security
 
+## 2.1 User Classes and Characteristics
+By User Login, anyone can enter into the website for getting any kind of art and craft. Users can view the list and make a purchase with the admin as well as he/she can get telecommunication service through it. Also, users can order art through this website. It will be very helpful who have an interest in art or painting. The user can be anyone. 
+
+## 2.2 Operating Environment
+The entire system will run on the software platform because it is a web application. Users can use their own unique id to access the internet and obtain our services. 
+Operating environment for the art and craft is listed below:
+•	Database: MySQL/SQLite
+•	Operating system: Windows/ Linux/ MAC.
+•	Back-end: PHP
+•	Front-end: HTML, CSS, Bootstrap, and JavaScript
+
+## 2.3 Design and Implementation Constraints
+1.	The system is encrypted and wirelessly networked.
+2.	We have to develop the application in PHP language.
+3.	A password is required to access the database.
+4.	Each user should have his or her own unique ID and password.
+5.	Only the administrator has full control over the system.
+
+## 2.4 Assumptions and Dependencies
+1.	Each user must have a valid user id and password.
+2.	Users can read and write English. 
+3.	Only the Admin can delete records.
+4.	Users are used to using the internet and can engage with websites.
+5.	The online payment method seems to be well among users.
+
+
+
+
+
+
+
+
+
+
+

@@ -141,9 +141,7 @@ Confirmation:
 ## 3.2.3 Performance Requirements:
 
 *     The system must not accumulate high numbers of users without any fault.
-
-*      Response to any kind of interaction must take no longer than 3 seconds to appear on the screen.
-
+*     Response to any kind of interaction must take no longer than 3 seconds to appear on the screen.
 *     The system must conform to the Microsoft accessibility.
 
 

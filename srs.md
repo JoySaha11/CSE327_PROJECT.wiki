@@ -173,17 +173,27 @@ Confirmation:
 
 ## 3.2 Non Functional Requirement
 
-## 3.2.3 Performance Requirements:
+## 3.2.1 Security Requirements
+
+*Protect users' personal information by encrypting.
+*The system will make use of a secure database.
+*Access control is a crucial part of data security since it determines who has access to and uses system data and resources - displaying the appropriate content to the appropriate audience.
+
+## 3.2.2 Performance Requirements:
 
 * The system must not accumulate high numbers of users without any fault.
 * Response to any kind of interaction must take no longer than 3 seconds to appear on the screen.
 * The system must conform to the Microsoft accessibility.
 
+## 3.2.3 Ethical Requirements
 
+* Providing equal and fair prices for all customers.
+* Providing customers with the points they deserve.
+* Customer purchase history is kept private
 
+## 3.2.4 Error Handling
 
-
-
+The operating system must handle predicted and unexpected failures to prevent data loss and prolonged downtime. If a user enters incorrect data, the system will handle the exception instead of closing down.
 
 
 

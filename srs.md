@@ -96,6 +96,7 @@ Operating environment for the art and craft is listed below:
 *    To register, user need an user name, email address, phone number, password and confirmation password.
 *    After providing the information of registration, user will get a confirmation message.
 *    User will be able to log in and log out of the system.
+*    For login user need to input user email and password.
 
 ## 3.1.2 As an admin, I want to login into the system.
 I want to view the website's sales history and information. So that I can appropriately execute administrative procedures.

@@ -90,17 +90,23 @@ Operating environment for the art and craft is listed below:
 ## 3. System Features:
 
 ## 3.1 As an admin, I want to login into the system.
-I want to view the website's sales history and information.
-So that I can appropriately execute administrative procedures.
-Confirmation: 
+
+ I want to view the website's sales history and information.
+ So that I can appropriately execute administrative procedures.
+
+ Confirmation: 
+
 •	Admins can access the system by entering their admin id and password.
 •	After providing the user name and password, Admin will get a confirmation message. 
 •	Admin can see the product list, buy and sell history, and order.
 •	Admin can log in and log out from the system.
 
 ## 3.2 Search product:
+
 On the homepage, there will be a search function that allows customers to find their desired items.
+
 Confirmation:
+
 •	Customers will find a search option after signing up as a user. 
 •	To search for a product, the customer needs to type the valid product title and use the search button.
 •	Customers can view the searching product.

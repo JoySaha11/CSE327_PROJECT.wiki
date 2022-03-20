@@ -108,7 +108,7 @@ Confirmation:
 •	Customers can view the searching product.
 •	Customers can place order. 
 
-##3.1.3 As a user, I want to order in online.
+## 3.1.3 As a user, I want to order in online.
 
 Confirmation:
 •       User has to search for artwork from online shop.
@@ -116,7 +116,7 @@ Confirmation:
 •       If the artworks are available then they can select and add these artworks in the cart.
 •       After adding artworks into the cart to confirm their order, they have to give email, phone number and mailing address for delivered the artwork.
 
-##3.1.4  As a user, I want to add artworks to the Shopping Cart and View Cart
+## 3.1.4  As a user, I want to add artworks to the Shopping Cart and View Cart
 Customers will find the desired product on the homepage. Customers can add the desired product to their shopping cart and purchase it after finding it.
 
 Confirmation:
@@ -125,7 +125,7 @@ Confirmation:
 •      If the artwork is added to the shopping cart, a confirmation success message will display.
 •      Customers will be able to view the shopping cart.
 
-##3.1.5 As a user, I want to Update Shopping Cart
+## 3.1.5 As a user, I want to Update Shopping Cart
 Before checkout, a customer can update his/her shopping cart. A customer can increase or decrease artwork quantity, delete artwork from the shopping cart. So that, customers can find better flexibility and get their desired artwork.
 
 Confirmation:
@@ -134,9 +134,9 @@ Confirmation:
 •      After adding a  artwork to the shopping cart, customers need to press the delete button to delete a  artwork from the shopping cart.
 •      Deleted (success),  artwork deleted confirmation message will display.
 
-##3.2 Non Functional Requirement
+## 3.2 Non Functional Requirement
 
-##3.2.3 Performance Requirements:
+## 3.2.3 Performance Requirements:
 
 •      The system must not accumulate high numbers of users without any fault.
 

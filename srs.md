@@ -164,14 +164,13 @@ Confirmation:
 * If the artwork is added to the shopping cart, a confirmation success message will display.
 * Customers will be able to view the shopping cart.
 
-## 3.1.8 As a user, I want to Update Shopping Cart
-Before checkout, a customer can update his/her shopping cart. A customer can increase or decrease artwork quantity, delete artwork from the shopping cart. So that, customers can find better flexibility and get their desired artwork.
+## 3.2.0 View Order details
+This feature is available only for the admin. Only the admin can view order details from the database.
 
 Confirmation:
-* After adding a artwork to the shopping cart, customers need to press the increment or decrement button to increase or decrease artwork quantity.
-* Quantity increase or decrease (success), the change of quantity will display.
-* After adding a  artwork to the shopping cart, customers need to press the delete button to delete a  artwork from the shopping cart.
-* Deleted (success),  artwork deleted confirmation message will display.
+* An Admin needs to register and log in to the admin dashboard.
+* To view order details, an admin needs to click the view orders button to initiate view order tables.
+* Admin will be able to see view order details.
 
 
 ## 3.2 Non Functional Requirement

@@ -14,5 +14,7 @@ The decision about Documentation Tolls that will be used in the project.
 # General Items:
 
 Assign one people to design a Use Case diagram.
+
 Assign two or three people to complete the UI design.
+
 Everyone should come up with their own UI(User Interface) draft.

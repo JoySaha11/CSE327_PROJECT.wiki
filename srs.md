@@ -175,9 +175,10 @@ Confirmation:
 
 ## 3.2.1 Security Requirements
 
-*Protect users' personal information by encrypting.
-*The system will make use of a secure database.
-*Access control is a crucial part of data security since it determines who has access to and uses system data and resources - displaying the appropriate content to the appropriate audience.
+* Protect users' personal information by encrypting.
+* The system will make use of a secure database.
+* Access control is a crucial part of data security since it determines who has access to and uses system data and resources - displaying the appropriate 
+  content to the appropriate audience.
 
 ## 3.2.2 Performance Requirements:
 

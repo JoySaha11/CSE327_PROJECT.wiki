@@ -87,18 +87,18 @@ Operating environment for the art and craft is listed below:
 4.	Users are used to using the internet and can engage with websites.
 5.	The online payment method seems to be well among users.
 
-## 3 Requirements:
+# 3 Requirements:
 
 ## 3.1 Functional Requirements
 
 ## 3.1.1 As an admin, I want to login into the system.
-I want to view the website's sales history and information.
-So that I can appropriately execute administrative procedures.
+I want to view the website's sales history and information. So that I can appropriately execute administrative procedures.
+
 Confirmation: 
-•	Admins can access the system by entering their admin id and password.
-•	After providing the user name and password, Admin will get a confirmation message. 
-•	Admin can see the product list, buy and sell history, and order.
-•	Admin can log in and log out from the system.
+*	Admins can access the system by entering their admin id and password.
+*	After providing the user name and password, Admin will get a confirmation message. 
+*	Admin can see the product list, buy and sell history, and order.
+*	Admin can log in and log out from the system.
 
 ## 3.1.2 Product Search
 On the homepage, there will be a search function that allows customers to find their desired items.

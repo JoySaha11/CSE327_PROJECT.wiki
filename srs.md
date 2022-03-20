@@ -91,19 +91,18 @@ Operating environment for the art and craft is listed below:
 
 ## 3.1 Functional Requirements
 
-## 3.1.1 As an user, I want to registration into the system.
-
-Confirmation: 
-*	Admins can access the system by entering their admin id and password.
-*	After providing the user name and password, Admin will get a confirmation message. 
-*	Admin can see the product list, buy and sell history, and order.
-*	Admin can log in and log out from the system.
+## 3.1.1 Customers will have two options on the homepage: registration and login. Any customer who wishes to purchase  Art must first 
+         complete the registration process.
 
 
+   #Confirmation:
+1.     To register, customers need an customers name, email address, phone number, password and confirmation password.
+2.     After providing the information of registration, customers will get a confirmation message.
+3.     Customers will be able to log in and log out of the system.
+4.     User as Art owner/Admin: To connect with customers, Admin also needs to register.
 
 
-
-## 3.1.1 As an admin, I want to login into the system.
+## 3.1.2 As an admin, I want to login into the system.
 I want to view the website's sales history and information. So that I can appropriately execute administrative procedures.
 
 Confirmation: 
@@ -112,7 +111,7 @@ Confirmation:
 *	Admin can see the product list, buy and sell history, and order.
 *	Admin can log in and log out from the system.
 
-## 3.1.2 Product Search
+## 3.1.3 Product Search
 On the homepage, there will be a search function that allows customers to find their desired items.
 
 Confirmation:
@@ -122,7 +121,7 @@ Confirmation:
 *	Customers can place order. 
 
 
-## 3.1.3 As an user I can contact the website admin so that I can find my necessary information.
+## 3.1.4 As an user I can contact the website admin so that I can find my necessary information.
 
 Confirmation:
 *	Customers will find a contact us option after signing up as a user. 
@@ -130,7 +129,7 @@ Confirmation:
 *	Customer find their necessary information by admin email admin reply their necessary information.
 
 
-## 3.1.4 As an admin I can add Artwork, craft and update details of the product in the website so that user can see the artwork and craft.
+## 3.1.5 As an admin I can add Artwork, craft and update details of the product in the website so that user can see the artwork and craft.
 
 Confirmation:
 *	An Admin need to registration and login to the admin dashboard.. 
@@ -138,7 +137,7 @@ Confirmation:
 *	Artwork Add (Success) – “Product is added successfully”. Product Add (Fail) – “Product is not added”.
 
 
-## 3.1.5 As an admin I can see the user list details so that I maintain the user list in this website.
+## 3.1.6 As an admin I can see the user list details so that I maintain the user list in this website.
 
 Confirmation:
 *	An Admin can see all the user this website. 
@@ -146,7 +145,7 @@ Confirmation:
 *	An admin can delete any users if anyone harm this website. 
 
 
-## 3.1.6 As a user, I want to order in online.
+## 3.1.7 As a user, I want to order in online.
 
 Confirmation:
 * User has to search for artwork from online shop.
@@ -154,7 +153,7 @@ Confirmation:
 * If the artworks are available then they can select and add these artworks in the cart.
 * After adding artworks into the cart to confirm their order, they have to give email, phone number and mailing address for delivered the artwork.
 
-## 3.1.7  As a user, I want to add artworks to the Shopping Cart and View Cart
+## 3.1.8  As a user, I want to add artworks to the Shopping Cart and View Cart
 Customers will find the desired product on the homepage. Customers can add the desired product to their shopping cart and purchase it after finding it.
 
 Confirmation:

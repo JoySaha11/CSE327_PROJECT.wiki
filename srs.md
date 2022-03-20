@@ -130,10 +130,11 @@ Confirmation:
 Before checkout, a customer can update his/her shopping cart. A customer can increase or decrease artwork quantity, delete artwork from the shopping cart. So that, customers can find better flexibility and get their desired artwork.
 
 Confirmation:
-•      After adding a artwork to the shopping cart, customers need to press the increment or decrement button to increase or decrease artwork quantity.
-•      Quantity increase or decrease (success), the change of quantity will display.
-•      After adding a  artwork to the shopping cart, customers need to press the delete button to delete a  artwork from the shopping cart.
-•      Deleted (success),  artwork deleted confirmation message will display.
+*     After adding a artwork to the shopping cart, customers need to press the increment or decrement button to increase or decrease artwork quantity.
+*     Quantity increase or decrease (success), the change of quantity will display.
+*     After adding a  artwork to the shopping cart, customers need to press the delete button to delete a  artwork from the shopping cart.
+*     Deleted (success),  artwork deleted confirmation message will display.
+
 
 ## 3.2 Non Functional Requirement
 

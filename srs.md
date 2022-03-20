@@ -102,28 +102,29 @@ Confirmation:
 
 ## 3.1.2 Product Search
 On the homepage, there will be a search function that allows customers to find their desired items.
+
 Confirmation:
-•	Customers will find a search option after signing up as a user. 
-•	To search for a product, the customer needs to type the valid product title and use the search button.
-•	Customers can view the searching product.
-•	Customers can place order. 
+*	Customers will find a search option after signing up as a user. 
+*	To search for a product, the customer needs to type the valid product title and use the search button.
+*	Customers can view the searching product.
+*	Customers can place order. 
 
 ## 3.1.3 As a user, I want to order in online.
 
 Confirmation:
-•       User has to search for artwork from online shop.
-•       User can view the artwork's price.
-•       If the artworks are available then they can select and add these artworks in the cart.
-•       After adding artworks into the cart to confirm their order, they have to give email, phone number and mailing address for delivered the artwork.
+*      User has to search for artwork from online shop.
+*      User can view the artwork's price.
+*      If the artworks are available then they can select and add these artworks in the cart.
+*      After adding artworks into the cart to confirm their order, they have to give email, phone number and mailing address for delivered the artwork.
 
 ## 3.1.4  As a user, I want to add artworks to the Shopping Cart and View Cart
 Customers will find the desired product on the homepage. Customers can add the desired product to their shopping cart and purchase it after finding it.
 
 Confirmation:
-•      After signing up as a customer, or a visitor without signing up, customers/visitors will find a search option to find artworks
-•      After selecting the artworks, users need to press Add to cart button.
-•      If the artwork is added to the shopping cart, a confirmation success message will display.
-•      Customers will be able to view the shopping cart.
+*     After signing up as a customer, or a visitor without signing up, customers/visitors will find a search option to find artworks
+*     After selecting the artworks, users need to press Add to cart button.
+*     If the artwork is added to the shopping cart, a confirmation success message will display.
+*     Customers will be able to view the shopping cart.
 
 ## 3.1.5 As a user, I want to Update Shopping Cart
 Before checkout, a customer can update his/her shopping cart. A customer can increase or decrease artwork quantity, delete artwork from the shopping cart. So that, customers can find better flexibility and get their desired artwork.

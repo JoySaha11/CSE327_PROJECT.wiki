@@ -91,15 +91,14 @@ Operating environment for the art and craft is listed below:
 
 ## 3.1 Functional Requirements
 
-## 3.1.1 Customers will have two options on the homepage: registration and login. Any customer who wishes to purchase  Art must first 
-         complete the registration process.
+## 3.1.1 Customers will have two options on the homepage: registration and login. Any customer who wishes to purchase  Art must first complete the registration process.
 
+Confirmation:
 
-   #Confirmation:
-1.     To register, customers need an customers name, email address, phone number, password and confirmation password.
-2.     After providing the information of registration, customers will get a confirmation message.
-3.     Customers will be able to log in and log out of the system.
-4.     User as Art owner/Admin: To connect with customers, Admin also needs to register.
+*    To register, customers need an customers name, email address, phone number, password and confirmation password.
+*    After providing the information of registration, customers will get a confirmation message.
+*    Customers will be able to log in and log out of the system.
+*    User as Art owner/Admin: To connect with customers, Admin also needs to register.
 
 
 ## 3.1.2 As an admin, I want to login into the system.

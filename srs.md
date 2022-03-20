@@ -112,10 +112,10 @@ Confirmation:
 ## 3.1.3 As a user, I want to order in online.
 
 Confirmation:
-*      User has to search for artwork from online shop.
-*      User can view the artwork's price.
-*      If the artworks are available then they can select and add these artworks in the cart.
-*      After adding artworks into the cart to confirm their order, they have to give email, phone number and mailing address for delivered the artwork.
+*     User has to search for artwork from online shop.
+*     User can view the artwork's price.
+*     If the artworks are available then they can select and add these artworks in the cart.
+*     After adding artworks into the cart to confirm their order, they have to give email, phone number and mailing address for delivered the artwork.
 
 ## 3.1.4  As a user, I want to add artworks to the Shopping Cart and View Cart
 Customers will find the desired product on the homepage. Customers can add the desired product to their shopping cart and purchase it after finding it.

@@ -159,7 +159,7 @@ Confirmation:
 * If the artwork is added to the shopping cart, a confirmation success message will display.
 * Customers will be able to view the shopping cart.
 
-## 3.2.0 View Order details
+## 3.1.9 View Order details
 This feature is available only for the admin. Only the admin can view order details from the database.
 
 Confirmation:

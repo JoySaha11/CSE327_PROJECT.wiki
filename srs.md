@@ -91,7 +91,7 @@ Operating environment for the art and craft is listed below:
 
 ## 3.1 Functional Requirements
 
-## 3.1.1 AS a user I want to complete my registration process so that I can use the platform.
+## 3.1.1 AS an user I want to complete my registration process so that I can use the platform.
 
 *    To register, user need an user name, email address, phone number, password and confirmation password.
 *    After providing the information of registration, user will get a confirmation message.

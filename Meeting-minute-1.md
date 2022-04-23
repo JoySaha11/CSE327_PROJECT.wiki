@@ -9,13 +9,12 @@ End Time: 10 pm
 
 1.The PHP programming language has been chosen as the project’s programming language.
 
+2.“phpDocumentor” is selected for the project as Documentation Tools.
+
 ## Actions
 
-1.Look into at least two code standards.
+1.Complete Use Case Diagram and Use Case details.
 
-2.At least one documentation tool.
+2.Complete User Interface design draft for each function.
 
-          Action  	                     Allocated team member(s)	             Deadline
-    1. Research Coding Standards	          JS,BB                             20/03/2022
-    2. Documentation Tool                         RAZ,NA                            20/03/2022
-
+    

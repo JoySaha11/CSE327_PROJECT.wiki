@@ -9,11 +9,10 @@ The name of the variable should be written in lower case. The names of all varia
 
 **Example:**
 
-      $first_name
-      $last_name
-      $number_of_months
-      $name_of_house
-      for Boolean type variable is_male = True
+      $user_name
+      $user_email
+      $user_message
+      
 
 
 

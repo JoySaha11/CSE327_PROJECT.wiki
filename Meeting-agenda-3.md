@@ -7,4 +7,4 @@ The next few days, we are going to work on building our website.
 The team must make a decision on the Unit Testing Tool that will be used for the project.
 
 ### General Items
-Each team member should begin coding for a few functions.
+Each team member should begin coding for follow the coding standard.

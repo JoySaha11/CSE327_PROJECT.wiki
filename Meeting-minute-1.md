@@ -15,7 +15,7 @@ End Time: 10 pm
 
 2.At least one documentation tool.
 
-      Action  	                     Allocated team member(s)	                Deadline
-    1. Research Coding Standards	    JS,BB                             20/03/2022
-    2. Documentation Tool                   RAZ,NA                            20/03/2022
+          Action  	                     Allocated team member(s)	             Deadline
+    1. Research Coding Standards	          JS,BB                             20/03/2022
+    2. Documentation Tool                         RAZ,NA                            20/03/2022
 

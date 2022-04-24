@@ -16,57 +16,6 @@ The name of the variable should be written in lower case. The names of all varia
 
 
 
-### Constants Name:
- All constants should be written in capital letters, with underscores separating words.
- **Example:** 
-        define( 'DOING_PHP', true );
-
-### Class Name:
-
-Capitalized words separated by underscores should be used in class names. Any acronyms should be written in all capital letters.
-
-**Example:**
-
-     class Product_Category{ }
-     Class Pro_Cat{}
-
-### Method Name:
-
-Any amount of letters, numerals, or underscores can follow a letter or underscore in a valid method name. 
-
-   **Examples:**
-
-          function foo($arg_1, $arg_2, /* ..., */ $arg_n)
-          {
-          echo "Example function.\n";
-           return $retval; }
-
-### Class Name: 
-
-Any number of letters, digits, or underscores can follow a letter or underscore in a valid class name. 
-
-**Example:**
-
-      class SimpleClass
-      {
-       public $var = 'a default value'; }
-
-### Indentation and spacing:
-
-Indentation and spacing should be constant throughout the code. Many programmers prefer a 4-space or 2-space indentation. Each layered statement in PHP is called a nested statement. 
-
-**Example:**
-
-     function foo() {
-     $x = 2; print($x);
-     }
-     function bar() {
-     print(1);
-     }
-
-
-
-
 
 
 
